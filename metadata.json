@@ -1,0 +1,8 @@
+{
+  "name": "Voice Remote",
+  "description": "Hands-free voice remote console with offline continuous listening, app control rules, custom voice macros, and PIN-protected security shield.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
